@@ -2,6 +2,8 @@
   <img src="assets/banner.svg" alt="Emirhan Titiz — Founder @ Observolabs" width="100%"/>
 </p>
 
+[![Buy me AI tokens](https://buymeatokens.com/api/badge/emottz?style=goal)](https://buymeatokens.com/emottz?ref=badge)
+
 <p align="center">
   <a href="https://observolabs.vercel.app"><img src="https://img.shields.io/badge/Portfolio-observolabs.vercel.app-5eead4?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio"/></a>
   <a href="https://linkedin.com/in/emirhantitiz"><img src="https://img.shields.io/badge/LinkedIn-emirhantitiz-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
