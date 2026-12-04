@@ -1,4 +1,3 @@
-[![Buy me AI tokens](https://buymeatokens.com/api/badge/emottz?style=goal)](https://buymeatokens.com/emottz?ref=badge)
 
 <p align="center">
   <img src="assets/banner.svg" alt="Emirhan Titiz — Founder @ Observolabs" width="100%"/>
