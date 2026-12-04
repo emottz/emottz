@@ -70,4 +70,3 @@ Need a product designed, animated or shipped? Or hiring? Email **[emottz199@gmai
 
 <p align="center"><sub>Built in Istanbul · coffee-powered ☕</sub></p>
 
-[![Buy me AI tokens](https://buymeatokens.com/api/badge/emottz)](https://buymeatokens.com/emottz?ref=badge)
